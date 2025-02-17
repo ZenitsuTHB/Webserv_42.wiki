@@ -1,6 +1,7 @@
 Ejemplo de archivo de configuracion:
 
 server {
+
     listen 8080;                  # Puerto en el que escucha el servidor
     server_name localhost;         # Nombre del servidor (opcional)
     root ./www;                    # Carpeta donde están los archivos estáticos
@@ -27,6 +28,7 @@ server {
 }
 
 server {
+
     listen 9090;                       # Otro servidor en un puerto diferente
     root ./site2;
     index home.html;
@@ -47,6 +49,7 @@ server {
 // Ejemplo configuracion minima
 
 server {
+
     listen 8080;
     root ./www;
     index index.html;
@@ -84,6 +87,7 @@ server {
 // Ejemplo con extras
 
 server {
+
     listen 8080;
     server_name mywebsite.com;
     root ./www;
