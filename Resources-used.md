@@ -19,7 +19,11 @@ https://www.youtube.com/watch?v=YwHErWJIh6Y
 
 Manuales:
 
+
 netinet/in.h: https://pubs.opengroup.org/onlinepubs/007904875/basedefs/netinet/in.h.html
+
 sockaddr: https://man7.org/linux/man-pages/man3/sockaddr.3type.html
+
 SOCMAXCONN: https://stackoverflow.com/questions/18073483/what-do-somaxconn-mean-in-c-socket-programming
+
 Connect
